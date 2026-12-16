@@ -75,7 +75,7 @@ def iniciar_sesion_con_token(token):
     return identidad
 
 EMAILS_ACCESO_ESPECIAL = {
-    'cmunguia@ci-sa.com.mx': {11, 10, 12, 7, 49},  
+    'cmunguia@ci-sa.com.mx': {11, 10, 12, 7, 49, 19},  
 }
 
 def grupos_permitidos():
